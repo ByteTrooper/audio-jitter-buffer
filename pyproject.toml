@@ -1,0 +1,13 @@
+[project]
+name = "audio-jitter-buffer"
+version = "0.1.0"
+description = "Adaptive jitter buffer for streaming audio: reorders out-of-order packets, conceals late and lost ones, and adapts playout delay to measured jitter. Standard library only."
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
