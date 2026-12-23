@@ -54,7 +54,15 @@ for frame in buf.pop_ready(now_ms):
 `push()` returns `False` for duplicates and late packets, so you can log them
 without re-checking the counters.
 
-## CLI
+## Install
+
+The package uses a `src/` layout, so `python -m audio_jitter_buffer` only works once it is on the path. From the repository root:
+
+```bash
+pip install -e .
+```
+
+## Run it
 
 Simulate a jittery, lossy stream and print the report:
 
